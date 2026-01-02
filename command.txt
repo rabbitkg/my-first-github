@@ -1,0 +1,11 @@
+# one time each project ot start git
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/rabbitkg/my-first-github.git
+git push -u origin main
+
+
+
+echo "# my-first-github" >> README.md
